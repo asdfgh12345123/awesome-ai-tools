@@ -1,6 +1,6 @@
 # Weekly Digest
 
-Generated: 2026-11-23 09:47 UTC
+Generated: 2026-11-30 10:36 UTC
 
 ## Current snapshot
 - Pages: 39
