@@ -164,6 +164,7 @@ The project also includes structured data and local validation scripts. Content 
 |------|-------|-------------|
 | [Perplexity](https://www.perplexity.ai/) | Free/Pro | AI search engine |
 | [Mem.ai](https://mem.ai/) | Free/Pro | Self-organizing workspace |
+| [ReMynd](https://remyndai.com/) | Freemium | macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support |
 | [Reclaim](https://reclaim.ai/) | Free/Pro | AI calendar management |
 | [Magical](https://www.getmagical.com/) | Free | AI text expansion |
 | [Motion](https://www.usemotion.com/) | $19/mo | AI project management |
